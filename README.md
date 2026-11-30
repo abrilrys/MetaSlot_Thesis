@@ -1,6 +1,6 @@
 # MetaSlot with a Differentiable Codebook
 
-Final project for the Deep Learning course (PCIC, UNAM). This repository builds on [MetaSlot](https://github.com/lhj-lhj/MetaSlot) (Liu et al., NeurIPS 2025) and adds a differentiable codebook lookup together with changes to deduplication, codebook updates and the second aggregation stage.
+This repository builds on [MetaSlot](https://github.com/lhj-lhj/MetaSlot) (Liu et al., NeurIPS 2025) and adds a differentiable codebook lookup together with changes to deduplication, codebook updates and the second aggregation stage.
 
 <p align="center">
   <img src="imgs/model.jpg" width="600">
